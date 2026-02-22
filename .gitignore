@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+
+# Data
+data/
+*.csv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Notebook Checkpoints
+.ipynb_checkpoints
+
+# Ignored as per USER request
+create_notebook.py
+Project_Report.md
+project_report.tex
+iclr2021_conference1.tex
+Template_for_ICLR_2021_Conference_Submission__1_.pdf
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.pdf
